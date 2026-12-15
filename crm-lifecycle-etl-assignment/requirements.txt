@@ -1,0 +1,2 @@
+# Standard library only for core pipeline & tests (Python 3.9+)
+# Optional: pytest>=8.0 if you prefer running tests via pytest

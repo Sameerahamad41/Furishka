@@ -1,0 +1,21 @@
+{
+  "rule_version": "1.0.0",
+  "as_of_date_default": "2026-11-16",
+  "activity_weights": {
+    "demo_request": 30,
+    "meeting": 25,
+    "call": 15,
+    "form_submit": 10,
+    "web_visit": 3,
+    "email_open": 2
+  },
+  "thresholds": {
+    "mql_score": 25,
+    "sql_score": 60,
+    "enterprise_company_size": 500,
+    "enterprise_opp_amount": 50000,
+    "onboarding_days": 30,
+    "renewal_window_days": 60,
+    "dormant_idle_days": 90
+  }
+}

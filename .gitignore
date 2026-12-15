@@ -1,0 +1,16 @@
+# Ignore cloned upstream reference repositories
+crm-lifecycle-etl/
+order-routing-api/
+
+# Python artifacts & environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+*.log
+
+# Runtime-generated Order Routing state DB (sample data CSVs remain tracked)
+order-routing-api-assignment/data/state.db
+order-routing-api-assignment/data/*.db
